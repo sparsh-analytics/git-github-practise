@@ -1,4 +1,4 @@
 # git-github-practise
 My repository for learing git and github commands and practicing version control.
 <br>
-Author - Sparsh Shrivastava
+Author - Sparsh Shrivastava (Ethical Learner)
